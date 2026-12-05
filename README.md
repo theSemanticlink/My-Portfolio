@@ -88,8 +88,10 @@ Then just open `index.html` in any browser — double-click it, or for live-relo
 
 - 📧 [sabihasaba2123@gmail.com](mailto:sabihasaba2123@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/sabiha-ferdousisaba201891328)
-- 💻 [GitHub](https://github.com/theSemanticlink)
-- ✕ [Twitter / X](https://x.com/SabihaC243462_)
+- 🐦 [Twitter / X](https://x.com/SabihaFerdousi4)
+- 📘 [Facebook](https://www.facebook.com/Sabiha.Ferdousi.4)
+- ⚔️ [Codeforces](https://codeforces.com/profile/Sabiha462)
+- 💬 [Discord](sabiha_357)
 
 ---
 
