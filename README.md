@@ -91,7 +91,7 @@ Then just open `index.html` in any browser — double-click it, or for live-relo
 - 🐦 [Twitter / X](https://x.com/SabihaFerdousi4)
 - 📘 [Facebook](https://www.facebook.com/Sabiha.Ferdousi.4)
 - ⚔️ [Codeforces](https://codeforces.com/profile/Sabiha462)
-- 💬 [Discord](sabiha_357)
+- 💬 [Discord] sabiha_357
 
 ---
 
